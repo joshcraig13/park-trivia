@@ -36,6 +36,9 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
+    "content": ".venv/bin/python scripts/build_content.py",
+    "content:check": ".venv/bin/python scripts/build_content.py --check",
+    "content:test": ".venv/bin/python -m pytest",
     "lint": "expo lint"
   },
   "private": true
