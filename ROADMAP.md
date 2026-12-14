@@ -4,7 +4,7 @@ Each step ends with something that works.
 
 | Step | What you'll have | What you'll learn | Status |
 |---|---|---|---|
-| 0. Setup | A GitHub repo and an empty Expo app running in the browser and on the phone (Expo Go) | Node and npm, how a project is laid out, git commit and push | In progress |
+| 0. Setup | A GitHub repo and an empty Expo app running in the browser and on the phone (Expo Go) | Node and npm, how a project is laid out, git commit and push | Done |
 | 1. Content script | Excel files in the repo, a Python script that makes the JSON and lists problems, and GitHub checking it on every push | Turning messy input into checked data, writing tests, automatic checks | Not started |
 | 2. Note cards | Home screen, a General section, and note cards using the real questions | React components, moving between screens, keeping track of what's on screen | Not started |
 | 3. Publish | GitHub puts the app on GitHub Pages on every push, and it's on the home screen | Automatic publishing (CI/CD), hosting | Not started |
@@ -18,6 +18,6 @@ After that: the real Android install by USB, then more games.
 - [x] Node, npm, git and Python installed
 - [x] Expo Go on the phone
 - [x] Expo app created and running in the browser
-- [ ] Running on the phone with Expo Go
+- [x] Running on the phone with Expo Go
 - [x] CLAUDE.md, ROADMAP.md and README.md added
-- [ ] Public GitHub repo created and first push done
+- [x] Public GitHub repo created and first push done
