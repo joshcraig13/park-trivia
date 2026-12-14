@@ -1,0 +1,4 @@
+# Python libraries for the content script (scripts/build_content.py).
+# Install them with: .venv/bin/pip install -r requirements.txt
+openpyxl==3.1.5  # reads and writes Excel files
+pytest==9.2.0    # runs the tests

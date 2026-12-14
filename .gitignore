@@ -42,3 +42,11 @@ example
 # generated native folders
 /ios
 /android
+
+# Python (content script)
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Excel's temporary lock file, made while a workbook is open
+~$*
