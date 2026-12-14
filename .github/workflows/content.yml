@@ -1,0 +1,30 @@
+# GitHub Actions workflow: checks the question content on every push.
+# GitHub runs these steps on a fresh Linux computer. If any step fails,
+# the commit gets a red X on GitHub; if all pass, a green check mark.
+
+name: Content check
+
+on: push # run on every push, to any branch
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      # Download this repo's files onto the computer.
+      - uses: actions/checkout@v7
+
+      # Install Python. Caching pip makes later runs faster.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+
+      - name: Install Python libraries
+        run: pip install -r requirements.txt
+
+      - name: Run the tests
+        run: python -m pytest
+
+      # Fails if an ID is blank, an ID is used twice, or content.json is out of date.
+      - name: Check content.json matches the Excel file
+        run: python scripts/build_content.py --check
